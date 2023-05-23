@@ -184,6 +184,9 @@ This mutation expects the `pay_order_id` and the `amount`. It will return [Paynl
 This mutation requires an INTEGRATION or ADMIN Authorization token to be used. <br/>
 See here how to [create an Authorization token](#create-authorization-token).
 <br/><br/>
+The `paynlRefundTransaction` mutation has a ACL rule linked to it, <br/>
+in order to use this mutation the `GraphQL - Refund` rule has to be turned on in the user's roles.
+<br/><br/>
 Sample:
 ```graphql
 mutation ($pay_order_id: String!, $amount: String) {
@@ -210,6 +213,9 @@ This mutation expects the `pay_order_id`. It will return [PaynlResultOutput](#pa
 This mutation requires an INTEGRATION or ADMIN Authorization token to be used. <br/>
 See here how to [create an Authorization token](#create-authorization-token).
 <br/><br/>
+The `paynlCaptureTransaction` mutation has a ACL rule linked to it, <br/>
+in order to use this mutation the `GraphQL - Capture` rule has to be turned on in the user's roles.
+<br/><br/>
 Sample:
 ```graphql
 mutation paynlCaptureTransaction($pay_order_id: String!, $order_number: String!) {
@@ -231,6 +237,9 @@ This mutation expects the `pay_order_id`. It will return [PaynlResultOutput](#pa
 <br/><br/>
 This mutation requires an INTEGRATION or ADMIN Authorization token to be used. <br/>
 See here how to [create an Authorization token](#create-authorization-token).
+<br/><br/>
+The `paynlVoidTransaction` mutation has a ACL rule linked to it, <br/>
+in order to use this mutation the `GraphQL - Void` rule has to be turned on in the user's roles.
 <br/><br/>
 Sample:
 ```graphql
