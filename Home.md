@@ -284,7 +284,8 @@ You can create an INTEGRATION token via the Magento backend.
 
 # Access Control List Rules
 
-In Magento you can give users, user roles with Access Control List Rules (ACL). These user roles are used to define permission of specific admins.<br/>
+In Magento you can give users, user roles with Access Control List Rules (ACL). 
+These user roles are used to define permission of specific admins.
 Some mutations can only be used when these user roles are enabled for the user.
 
 In order to activate user roles for users navigate to the following page in the Magento backend:<br/>
