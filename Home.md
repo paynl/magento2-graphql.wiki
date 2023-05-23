@@ -11,6 +11,7 @@
     - [Capturing order](#capturing-order)
     - [Voiding order](#voiding-order)
 - [Create Authorization token](#create-authorization-token)
+- [Access Control List Rules](#access-control-list-rules)
 - [Types](#types)
 - [Outputs](#outputs)
 
@@ -184,7 +185,7 @@ This mutation expects the `pay_order_id` and the `amount`. It will return [Paynl
 This mutation requires an INTEGRATION or ADMIN Authorization token to be used. <br/>
 See here how to [create an Authorization token](#create-authorization-token).
 <br/><br/>
-The `paynlRefundTransaction` mutation has a ACL rule linked to it, <br/>
+The `paynlRefundTransaction` mutation has a [ACL](##access-control-list-rules) rule linked to it, <br/>
 in order to use this mutation the `GraphQL - Refund` rule has to be turned on in the user's roles.
 <br/><br/>
 Sample:
@@ -213,7 +214,7 @@ This mutation expects the `pay_order_id`. It will return [PaynlResultOutput](#pa
 This mutation requires an INTEGRATION or ADMIN Authorization token to be used. <br/>
 See here how to [create an Authorization token](#create-authorization-token).
 <br/><br/>
-The `paynlCaptureTransaction` mutation has a ACL rule linked to it, <br/>
+The `paynlCaptureTransaction` mutation has a [ACL](##access-control-list-rules) rule linked to it, <br/>
 in order to use this mutation the `GraphQL - Capture` rule has to be turned on in the user's roles.
 <br/><br/>
 Sample:
@@ -238,7 +239,7 @@ This mutation expects the `pay_order_id`. It will return [PaynlResultOutput](#pa
 This mutation requires an INTEGRATION or ADMIN Authorization token to be used. <br/>
 See here how to [create an Authorization token](#create-authorization-token).
 <br/><br/>
-The `paynlVoidTransaction` mutation has a ACL rule linked to it, <br/>
+The `paynlVoidTransaction` mutation has a [ACL](#access-control-list-rules) rule linked to it, <br/>
 in order to use this mutation the `GraphQL - Void` rule has to be turned on in the user's roles.
 <br/><br/>
 Sample:
@@ -278,6 +279,22 @@ You can create an INTEGRATION token via the Magento backend.
 - Then click "Allow" at the top right of the screen.
 - You will now be presented with several codes. Copy past the "Access Token" and Click Done.
 
+
+<br/>
+
+# Access Control List Rules
+
+In Magento you can give users, user roles with Access Control List Rules (ACL). These user roles are used to define permission of specific admins.<br/>
+Some mutations can only be used when these user roles are enabled for the user.
+
+In order to activate user roles for users navigate to the following page in the Magento backend:<br/>
+`System` > `Permissions` > `User Roles`
+
+Select the user-group you want to activate the roles for and navigate to the tab `Role Resources`.
+
+On this page you have 2 options in **Resource Access**: <br/>
+1. **All (default)**, this gives the user access to all available roles. <br/>
+2. **Custom**, this allows you to add specific roles to a user. <br/>
 <br/><br/>
 
 # Types
