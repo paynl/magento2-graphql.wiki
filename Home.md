@@ -95,7 +95,8 @@ mutation {
   placeOrder(
     input: {
         cart_id: $cart_id, 
-        pay_return_url: $pay_return_url
+        pay_return_url: $pay_return_url, 
+        pay_send_increment_id: $pay_send_increment_id
     }
   ){
     order {
@@ -107,7 +108,8 @@ mutation {
 ```
 ### Variables
 **`$cartId`**: The cartId Magento provides upon creating a cart <br/>
-**`$pay_return_url`**: The URL the customer is redirected to after completing a payment.
+**`$pay_return_url`**: The URL the customer is redirected to after completing a payment. <br/>
+**`$pay_send_increment_id`**: Boolean. When set to true, the Magento incrementId will be added to the pay_return_url as query string.
 
 <br/>
 
